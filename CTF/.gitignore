@@ -1,0 +1,19 @@
+# Environment files
+.env
+**/.env
+
+# Node modules
+node_modules/
+
+# VS Code
+.vscode/
+
+# Build files
+dist/
+build/
+
+# Logs
+ 
+ # C build artifacts
+*.exe
+*.o
