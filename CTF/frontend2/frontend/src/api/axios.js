@@ -2,7 +2,7 @@ import axios from 'axios';
 
 const api = axios.create({
   baseURL: '/api',
-  timeout: 10000, // 10 second timeout — won't hang forever
+  timeout: 60000, // 60 second timeout — won't hang forever
 });
 
 api.interceptors.request.use(config => {

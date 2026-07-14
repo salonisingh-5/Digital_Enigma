@@ -6,9 +6,9 @@ const { Pool }= require('pg');
 
 const pool = new Pool({
   host:     process.env.DB_HOST     || 'localhost',
-  database: process.env.DB_NAME     || 'ctf_platform',
+  database: process.env.DB_NAME     || 'postgres',
   user:     process.env.DB_USER     || 'postgres',
-  password: process.env.DB_PASSWORD || '',
+  password: process.env.DB_PASSWORD || 'ShreyaSharma@21.8',
   port:     5432,
 });
 

@@ -12,7 +12,7 @@ const pool  = new Pool({
 });
 
 function getModel() {
-  return genAI.getGenerativeModel({ model: 'gemini-2.5-flash' });
+  return genAI.getGenerativeModel({ model: 'gemini-flash-latest' });
 }
 
 // ── 1. HINT — 3 levels, Gemini generates each ────────────────────────────────
